@@ -22,3 +22,5 @@ export class CreateWaterReportTable1720000000000 implements MigrationInterface {
     await queryRunner.query(`DROP TABLE IF EXISTS "WATER_REPORT"`);
   }
 }
+
+//commit de prueba
